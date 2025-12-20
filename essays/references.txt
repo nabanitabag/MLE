@@ -1,0 +1,4 @@
+[1] Chang, Y., Wang, X., Wang, J., Wu, Y., Yang, L., Zhu, K., ... & Xie, X. (2024). A survey on evaluation of large language models. ACM transactions on intelligent systems and technology, 15(3), 1-45.
+[2] Huang, L., Yu, W., Ma, W., Zhong, W., Feng, Z., Wang, H., ... & Liu, T. (2025). A survey on hallucination in large language models: Principles, taxonomy, challenges, and open questions. ACM Transactions on Information Systems,  43(2), 1-55.
+[3] G. Mileva, “Top 10 AI Influencers Making Waves on Instagram,” InfluencerMarketingHub, Mar. 21, 2025. [Online]. Available: https://influencermarketinghub.com/ai-influencers-instagram/
+[4] J. Morrison, C. Na, J. Fernandez, T. Dettmers, E. Strubell, and J. Dodge, “Holistically Evaluating the Environmental Impact of Creating Language Models,” in Proc. 13th Int. Conf. on Learning Representations (ICLR), 2025. [Online]. Available: https://arxiv.org/abs/2503.05804
