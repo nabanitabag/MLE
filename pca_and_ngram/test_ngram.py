@@ -205,4 +205,4 @@ if __name__ == "__main__":
         run_interactive_demo()
     else:
         print("\nPlease fix the above errors and rerun the test.")
-      
+        sys.exit(1)
